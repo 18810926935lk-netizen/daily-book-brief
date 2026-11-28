@@ -428,5 +428,15 @@
     "message_id": "32305",
     "sha256": "a624c70b29ed897d8499e64aaaf3d36ae96debe763adc0a905796faffc0dbdbc",
     "collected_at": "2026-11-28T00:06:54.446978+00:00"
+  },
+  "financial-times:undated:32312": {
+    "message_id": "32312",
+    "sha256": "420cdd1779d2aa2cfafa9314cf3ac92e3b5aac6693880acccfa0f2dfe81e95ca",
+    "collected_at": "2026-11-28T22:31:33.396235+00:00"
+  },
+  "financial-times:2026-11-28": {
+    "message_id": "32312",
+    "sha256": "420cdd1779d2aa2cfafa9314cf3ac92e3b5aac6693880acccfa0f2dfe81e95ca",
+    "collected_at": "2026-11-28T22:31:33.396235+00:00"
   }
 }

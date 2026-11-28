@@ -68,6 +68,19 @@
       "ocr_low_text_pages_remaining": 12
     },
     {
+      "publication": "Financial Times",
+      "filename": "FT Weekend Magazine ²⁸¹¹²⁰²⁶.pdf",
+      "message_id": "32312",
+      "issue_key": "financial-times:2026-11-28",
+      "issue_date": "2026-11-28",
+      "issue_date_basis": "upload_date_estimate_user_authorized_may_differ_by_one_day",
+      "source": "https://t.me/demagazinesharing/32312",
+      "sha256": "420cdd1779d2aa2cfafa9314cf3ac92e3b5aac6693880acccfa0f2dfe81e95ca",
+      "collected_at": "2026-11-28T22:31:33.396235+00:00",
+      "pages": 48,
+      "ocr_low_text_pages_remaining": 14
+    },
+    {
       "publication": "Literary Review",
       "filename": "Literary_Review_of_Canada_-_December_2026.pdf",
       "message_id": "32305",
