@@ -438,5 +438,10 @@
     "message_id": "32312",
     "sha256": "420cdd1779d2aa2cfafa9314cf3ac92e3b5aac6693880acccfa0f2dfe81e95ca",
     "collected_at": "2026-11-28T22:31:33.396235+00:00"
+  },
+  "washington-post:2026-11-28": {
+    "message_id": "32329",
+    "sha256": "aa77641bd5df42f61634ec8f2fcbc8c51a9fe9bfa56b3ec1b9f30a8caa7cc2bb",
+    "collected_at": "2026-11-29T22:43:37.128020+00:00"
   }
 }
