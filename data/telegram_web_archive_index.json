@@ -290,6 +290,19 @@
       "ocr_low_text_pages_remaining": 3
     },
     {
+      "publication": "The New York Review of Books",
+      "filename": "The_New_York_Review_of_Books_-_17_December_2026.pdf",
+      "message_id": "32300",
+      "issue_key": "nyrb:2026-12-17",
+      "issue_date": "2026-12-17",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32300",
+      "sha256": "a9d5852f3ff40a54e652d45dd80ebb3d6b460091457b17642f76a54979f3b81b",
+      "collected_at": "2026-12-03T18:16:43.098383+00:00",
+      "pages": 72,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
       "publication": "The New York Times",
       "filename": "NYT International 1111.pdf",
       "message_id": "31677",
@@ -444,6 +457,19 @@
       "collected_at": "2026-11-26T00:25:32.298095+00:00",
       "pages": 20,
       "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The New York Times",
+      "filename": "The-New-York-Times-International-02-12-2026.pdf",
+      "message_id": "32470",
+      "issue_key": "nytimes:2026-12-02",
+      "issue_date": "2026-12-02",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32470",
+      "sha256": "244758d800d18b7f08bdb9bb5684e1108e2cc73d7f7f051c27b79f90835ffa97",
+      "collected_at": "2026-12-03T18:16:27.604357+00:00",
+      "pages": 16,
+      "ocr_low_text_pages_remaining": 1
     },
     {
       "publication": "The New Yorker",
@@ -860,6 +886,19 @@
       "sha256": "ed8457ac7f8e983628edfb17a18ef4f92ccc38ea3732f3a8bd393fa7ffff3d4d",
       "collected_at": "2026-12-02T13:56:43.422425+00:00",
       "pages": 40,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Washington Post",
+      "filename": "The Washington Post - December 03, 2026.pdf",
+      "message_id": "32488",
+      "issue_key": "washington-post:2026-12-03",
+      "issue_date": "2026-12-03",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32488",
+      "sha256": "4719dde7387a79a0167c6d6044e15998bf7b12df8d71ef8158a102273ece74b9",
+      "collected_at": "2026-12-03T18:15:14.814592+00:00",
+      "pages": 52,
       "ocr_low_text_pages_remaining": 0
     }
   ]
