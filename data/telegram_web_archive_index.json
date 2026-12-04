@@ -680,6 +680,19 @@
       "ocr_low_text_pages_remaining": 0
     },
     {
+      "publication": "The Wall Street Journal",
+      "filename": "The Wall Street Journal - December 04, 2026.pdf",
+      "message_id": "32534",
+      "issue_key": "wsj:2026-12-04",
+      "issue_date": "2026-12-04",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32534",
+      "sha256": "4021e70f32979706a4613a7a6388016c401009edf6ca91ab983d0432eb1a1132",
+      "collected_at": "2026-12-04T23:18:02.386794+00:00",
+      "pages": 44,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
       "publication": "The Washington Post",
       "filename": null,
       "message_id": "31629",
