@@ -472,6 +472,19 @@
       "ocr_low_text_pages_remaining": 1
     },
     {
+      "publication": "The New York Times",
+      "filename": "NYT International 0512.pdf",
+      "message_id": "32541",
+      "issue_key": "nytimes:2026-12-05",
+      "issue_date": "2026-12-05",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32541",
+      "sha256": "5cafe2c781d44b617a7f3e5571086fd7f43bdade67d504d5ac46c794df3f6552",
+      "collected_at": "2026-12-05T22:44:41.882724+00:00",
+      "pages": 24,
+      "ocr_low_text_pages_remaining": 2
+    },
+    {
       "publication": "The New Yorker",
       "filename": "The New Yorker_1611.pdf",
       "message_id": "31634",
