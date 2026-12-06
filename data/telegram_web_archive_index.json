@@ -926,6 +926,19 @@
       "collected_at": "2026-12-03T18:15:14.814592+00:00",
       "pages": 52,
       "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Washington Post",
+      "filename": "The-Washington-Post-06-12-2026.pdf",
+      "message_id": "32582",
+      "issue_key": "washington-post:2026-12-06",
+      "issue_date": "2026-12-06",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32582",
+      "sha256": "b3eaaa34f70663d2387fea5c3a46527f7962bafe9577dfcd055f8b4fbe37da6c",
+      "collected_at": "2026-12-06T22:50:35.022477+00:00",
+      "pages": 36,
+      "ocr_low_text_pages_remaining": 0
     }
   ]
 }
