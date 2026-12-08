@@ -290,6 +290,19 @@
       "ocr_low_text_pages_remaining": 3
     },
     {
+      "publication": "The Guardian",
+      "filename": "The Guardian UK - 7 December 2026.pdf",
+      "message_id": "32598",
+      "issue_key": "guardian:2026-12-07",
+      "issue_date": "2026-12-07",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32598",
+      "sha256": "8e0bbad10c53413fac9957c45cc61727fab815f5df0a2e36787fb1cefd778bdb",
+      "collected_at": "2026-12-08T05:07:44.294636+00:00",
+      "pages": 64,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
       "publication": "The New York Review of Books",
       "filename": "The_New_York_Review_of_Books_-_17_December_2026.pdf",
       "message_id": "32300",
@@ -485,6 +498,19 @@
       "ocr_low_text_pages_remaining": 2
     },
     {
+      "publication": "The New York Times",
+      "filename": "NYT International 0812.pdf",
+      "message_id": "32623",
+      "issue_key": "nytimes:2026-12-08",
+      "issue_date": "2026-12-08",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32623",
+      "sha256": "1005f915e3c4b9db0e3a2f3af33e61dbb3c1cc49176f1c7473569d1c8d366a52",
+      "collected_at": "2026-12-08T05:07:28.269647+00:00",
+      "pages": 16,
+      "ocr_low_text_pages_remaining": 1
+    },
+    {
       "publication": "The New Yorker",
       "filename": "The New Yorker_1611.pdf",
       "message_id": "31634",
@@ -521,6 +547,19 @@
       "sha256": "add74452e5df754cf969fce6c4f7dcb4c77e51556777ede443b0d1d4b84bb1f1",
       "collected_at": "2026-11-24T03:07:26.718222+00:00",
       "pages": 90,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The New Yorker",
+      "filename": "The New Yorker_1412.pdf",
+      "message_id": "32609",
+      "issue_key": "new-yorker:2026-12-14",
+      "issue_date": "2026-12-14",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32609",
+      "sha256": "7cc75e179bd0263804e6a5bef8d0845ffd0961ec9c6d79b8015480c8f3448c77",
+      "collected_at": "2026-12-08T05:07:57.458609+00:00",
+      "pages": 82,
       "ocr_low_text_pages_remaining": 0
     },
     {
@@ -703,6 +742,19 @@
       "sha256": "4021e70f32979706a4613a7a6388016c401009edf6ca91ab983d0432eb1a1132",
       "collected_at": "2026-12-04T23:18:02.386794+00:00",
       "pages": 44,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Wall Street Journal",
+      "filename": "The Wall Street Journal - December 07, 2026.pdf",
+      "message_id": "32601",
+      "issue_key": "wsj:2026-12-07",
+      "issue_date": "2026-12-07",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32601",
+      "sha256": "d92546db56bf001e5c975391bac21470b8141f725346900911d40279e8f0bb6f",
+      "collected_at": "2026-12-08T05:05:38.797357+00:00",
+      "pages": 34,
       "ocr_low_text_pages_remaining": 0
     },
     {
@@ -938,6 +990,19 @@
       "sha256": "b3eaaa34f70663d2387fea5c3a46527f7962bafe9577dfcd055f8b4fbe37da6c",
       "collected_at": "2026-12-06T22:50:35.022477+00:00",
       "pages": 36,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Washington Post",
+      "filename": "The Washington Post_0712.pdf",
+      "message_id": "32602",
+      "issue_key": "washington-post:2026-12-07",
+      "issue_date": "2026-12-07",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32602",
+      "sha256": "adf32e7747d00f097699c7b11c63644bbac193e80db56c9b18d64f254acbe100",
+      "collected_at": "2026-12-08T05:06:46.927409+00:00",
+      "pages": 44,
       "ocr_low_text_pages_remaining": 0
     }
   ]
