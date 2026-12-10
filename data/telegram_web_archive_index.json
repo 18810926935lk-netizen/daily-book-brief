@@ -316,6 +316,19 @@
       "ocr_low_text_pages_remaining": 0
     },
     {
+      "publication": "The Guardian",
+      "filename": "The Guardian UK - 9 December 2026.pdf",
+      "message_id": "32652",
+      "issue_key": "guardian:2026-12-09",
+      "issue_date": "2026-12-09",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32652",
+      "sha256": "dfe3a9afff6437fef3afff7d2c442af194022dfc84b85bd5d0a240929d96f0bc",
+      "collected_at": "2026-12-10T06:33:34.933894+00:00",
+      "pages": 64,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
       "publication": "The New York Review of Books",
       "filename": "The_New_York_Review_of_Books_-_17_December_2026.pdf",
       "message_id": "32300",
@@ -522,6 +535,19 @@
       "collected_at": "2026-12-08T05:07:28.269647+00:00",
       "pages": 16,
       "ocr_low_text_pages_remaining": 1
+    },
+    {
+      "publication": "The New York Times",
+      "filename": "NYT International 1012.pdf",
+      "message_id": "32695",
+      "issue_key": "nytimes:2026-12-10",
+      "issue_date": "2026-12-10",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32695",
+      "sha256": "a7afa403ff5db42bc7e4ab46f6ab3a1d059f89a15b3702f305a4c1437db9c898",
+      "collected_at": "2026-12-10T06:33:18.540432+00:00",
+      "pages": 20,
+      "ocr_low_text_pages_remaining": 2
     },
     {
       "publication": "The New Yorker",
@@ -784,6 +810,19 @@
       "ocr_low_text_pages_remaining": 0
     },
     {
+      "publication": "The Wall Street Journal",
+      "filename": "The Wall Street Journal_0912.pdf",
+      "message_id": "32664",
+      "issue_key": "wsj:2026-12-09",
+      "issue_date": "2026-12-09",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32664",
+      "sha256": "c4cbd4399c57a4065823160c2c31cde78cf9e4cbd0320c174413d1ea9e24d233",
+      "collected_at": "2026-12-10T06:32:15.831263+00:00",
+      "pages": 30,
+      "ocr_low_text_pages_remaining": 1
+    },
+    {
       "publication": "The Washington Post",
       "filename": null,
       "message_id": "31629",
@@ -1042,6 +1081,19 @@
       "sha256": "da531e83d6026b5d812b77a36a8cbf3e14b3b32783eec7d38d864148b167f77a",
       "collected_at": "2026-12-09T01:54:47.353274+00:00",
       "pages": 40,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Washington Post",
+      "filename": "The Washington Post - December 9, 2026.pdf",
+      "message_id": "32686",
+      "issue_key": "washington-post:2026-12-09",
+      "issue_date": "2026-12-09",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32686",
+      "sha256": "8489d3380d967d65c5b1110b63b66136ee38b3131f88551424f62ab7eab41bd8",
+      "collected_at": "2026-12-10T06:32:32.831059+00:00",
+      "pages": 82,
       "ocr_low_text_pages_remaining": 0
     }
   ]
