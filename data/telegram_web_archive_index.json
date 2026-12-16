@@ -368,6 +368,19 @@
       "ocr_low_text_pages_remaining": 0
     },
     {
+      "publication": "The Guardian",
+      "filename": "The Guardian  UK - 16 December 2026.pdf",
+      "message_id": "32975",
+      "issue_key": "guardian:2026-12-16",
+      "issue_date": "2026-12-16",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32975",
+      "sha256": "03c879452e7ed49a6fd8b58fa44c3dd269b3541289fd50e50196a3204000a64a",
+      "collected_at": "2026-12-16T07:46:15.680654+00:00",
+      "pages": 64,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
       "publication": "The New York Review of Books",
       "filename": "The_New_York_Review_of_Books_-_17_December_2026.pdf",
       "message_id": "32300",
@@ -639,6 +652,19 @@
       "collected_at": "2026-12-15T12:44:21.607828+00:00",
       "pages": 24,
       "ocr_low_text_pages_remaining": 3
+    },
+    {
+      "publication": "The New York Times",
+      "filename": "NYT International 1612.pdf",
+      "message_id": "32966",
+      "issue_key": "nytimes:2026-12-16",
+      "issue_date": "2026-12-16",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32966",
+      "sha256": "112916879ae7a964913de7db388fdf31602b41618f385a98f63f0c75b828bceb",
+      "collected_at": "2026-12-16T07:46:01.190437+00:00",
+      "pages": 20,
+      "ocr_low_text_pages_remaining": 1
     },
     {
       "publication": "The New Yorker",
@@ -963,6 +989,19 @@
       "sha256": "93959d1f547fe2f27553a50fc9d816aa2710e71f917902fe811f8353caba0115",
       "collected_at": "2026-12-15T12:42:57.014280+00:00",
       "pages": 28,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Wall Street Journal",
+      "filename": "The Wall Street Journal - 16 December 2026.pdf",
+      "message_id": "32982",
+      "issue_key": "wsj:2026-12-16",
+      "issue_date": "2026-12-16",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/32982",
+      "sha256": "84ff725712ae01cec6aa52850a7cd15a1fcb443f24da99d3164a70333581f754",
+      "collected_at": "2026-12-16T07:45:11.482289+00:00",
+      "pages": 32,
       "ocr_low_text_pages_remaining": 0
     },
     {
