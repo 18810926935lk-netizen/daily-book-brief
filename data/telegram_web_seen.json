@@ -653,5 +653,30 @@
     "message_id": "33018",
     "sha256": "9893dbd2d3873b34f04dd3e96ed111fb2114a66e9fcdbab2e70d5309bfd73383",
     "collected_at": "2026-12-17T20:38:39.124858+00:00"
+  },
+  "washington-post:2026-12-18": {
+    "message_id": "33073",
+    "sha256": "9e0efcb80d55488f9d2b54e45f3feab514b61bba27f54f90e8b3e7d2629c10b6",
+    "collected_at": "2026-12-18T20:34:17.725843+00:00"
+  },
+  "nytimes:2026-12-18": {
+    "message_id": "33042",
+    "sha256": "f7d0250f8220b907b6224fe6137b7a0223587811ebe983af939a53c731938708",
+    "collected_at": "2026-12-18T20:35:16.497028+00:00"
+  },
+  "economist:2026-12-19": {
+    "message_id": "33052",
+    "sha256": "55e77bc86f9beb3fcbb429698dbe80d7b2f141a55a29021130b3bc16823aa048",
+    "collected_at": "2026-12-18T20:35:30.817418+00:00"
+  },
+  "guardian:2026-12-18": {
+    "message_id": "33068",
+    "sha256": "c9805d31929724358391b5e98bc962546a53423b45b7fa7f1b302bbed5f1e55b",
+    "collected_at": "2026-12-18T20:35:42.612022+00:00"
+  },
+  "atlantic:2027-01-01": {
+    "message_id": "32618",
+    "sha256": "bb16d77c0f0d7de2f6f318a62c880b5c6b1df27abd05395c38c9fe358341bf24",
+    "collected_at": "2026-12-18T20:35:57.785741+00:00"
   }
 }
