@@ -678,5 +678,10 @@
     "message_id": "32618",
     "sha256": "bb16d77c0f0d7de2f6f318a62c880b5c6b1df27abd05395c38c9fe358341bf24",
     "collected_at": "2026-12-18T20:35:57.785741+00:00"
+  },
+  "nytimes:2026-12-20": {
+    "message_id": "33128",
+    "sha256": "7abbecdd214616ea735f7eca0f727f2b7c8ead43c1283629f9d028620513548a",
+    "collected_at": "2026-12-20T20:08:20.811579+00:00"
   }
 }

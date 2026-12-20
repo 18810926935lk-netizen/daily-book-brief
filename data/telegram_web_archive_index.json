@@ -745,6 +745,19 @@
       "ocr_low_text_pages_remaining": 0
     },
     {
+      "publication": "The New York Times",
+      "filename": "NYT Magazine 2012.pdf",
+      "message_id": "33128",
+      "issue_key": "nytimes:2026-12-20",
+      "issue_date": "2026-12-20",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/33128",
+      "sha256": "7abbecdd214616ea735f7eca0f727f2b7c8ead43c1283629f9d028620513548a",
+      "collected_at": "2026-12-20T20:08:20.811579+00:00",
+      "pages": 44,
+      "ocr_low_text_pages_remaining": 5
+    },
+    {
       "publication": "The New Yorker",
       "filename": "The New Yorker_1611.pdf",
       "message_id": "31634",
