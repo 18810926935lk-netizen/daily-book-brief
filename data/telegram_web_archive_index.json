@@ -472,6 +472,19 @@
       "ocr_low_text_pages_remaining": 0
     },
     {
+      "publication": "The Guardian",
+      "filename": "The Guardian UK - 24 December 2026.pdf",
+      "message_id": "33284",
+      "issue_key": "guardian:2026-12-24",
+      "issue_date": "2026-12-24",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/33284",
+      "sha256": "c22cf145f882a0452b599f6e76c9eaa089cef87d8d9b25136af86ff1175a2da6",
+      "collected_at": "2026-12-24T21:20:50.965597+00:00",
+      "pages": 44,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
       "publication": "The New York Review of Books",
       "filename": "The_New_York_Review_of_Books_-_17_December_2026.pdf",
       "message_id": "32300",
@@ -832,6 +845,19 @@
       "source": "https://t.me/demagazinesharing/33220",
       "sha256": "4c3003a73497ff3d50b717456ac6dbcf801144536aae08f863d1e23688d3dff5",
       "collected_at": "2026-12-23T21:23:11.900712+00:00",
+      "pages": 16,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The New York Times",
+      "filename": "NYT International 2412.pdf",
+      "message_id": "33267",
+      "issue_key": "nytimes:2026-12-24",
+      "issue_date": "2026-12-24",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/33267",
+      "sha256": "dc7aacc965f7b55319d50334863032ba9ae9d819b116e880a82cd9db0aaa3795",
+      "collected_at": "2026-12-24T21:20:41.441102+00:00",
       "pages": 16,
       "ocr_low_text_pages_remaining": 0
     },
@@ -1601,6 +1627,19 @@
       "sha256": "1df89247baa822abe32c8142a05e31e420fb99a1b7e8e9d37ae4b19e70ee6787",
       "collected_at": "2026-12-23T21:22:25.188699+00:00",
       "pages": 82,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Washington Post",
+      "filename": "The Washington Post - December 24, 2026.pdf",
+      "message_id": "33296",
+      "issue_key": "washington-post:2026-12-24",
+      "issue_date": "2026-12-24",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/33296",
+      "sha256": "ac3d820a223eafd26b6d0c2683e8823ac80b70dd46078e163f114eedfe2b8f58",
+      "collected_at": "2026-12-24T21:20:00.538559+00:00",
+      "pages": 40,
       "ocr_low_text_pages_remaining": 0
     }
   ]
