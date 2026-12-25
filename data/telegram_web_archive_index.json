@@ -1641,6 +1641,19 @@
       "collected_at": "2026-12-24T21:20:00.538559+00:00",
       "pages": 40,
       "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Washington Post",
+      "filename": "The Washington Post - December 25, 2026.pdf",
+      "message_id": "33307",
+      "issue_key": "washington-post:2026-12-25",
+      "issue_date": "2026-12-25",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/33307",
+      "sha256": "4516f21673b964f748bfbaa59f27c7f852a4dbcc5ec6efbb16b14b4bdfb96f8e",
+      "collected_at": "2026-12-25T21:21:22.443192+00:00",
+      "pages": 56,
+      "ocr_low_text_pages_remaining": 0
     }
   ]
 }
