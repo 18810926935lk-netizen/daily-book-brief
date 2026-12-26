@@ -753,5 +753,10 @@
     "message_id": "33307",
     "sha256": "4516f21673b964f748bfbaa59f27c7f852a4dbcc5ec6efbb16b14b4bdfb96f8e",
     "collected_at": "2026-12-25T21:21:22.443192+00:00"
+  },
+  "washington-post:2026-12-26": {
+    "message_id": "33325",
+    "sha256": "f17c23d2042e1dde08ceabac571cdb2401dcea4a0ab28810281f13e1dcb14ab9",
+    "collected_at": "2026-12-26T20:31:57.622218+00:00"
   }
 }
