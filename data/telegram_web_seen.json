@@ -758,5 +758,15 @@
     "message_id": "33325",
     "sha256": "f17c23d2042e1dde08ceabac571cdb2401dcea4a0ab28810281f13e1dcb14ab9",
     "collected_at": "2026-12-26T20:31:57.622218+00:00"
+  },
+  "washington-post:2026-12-27": {
+    "message_id": "33348",
+    "sha256": "1e6a826ed70534efce578b39376470c864a004a5e94c13968dd282cc55257e72",
+    "collected_at": "2026-12-27T20:42:24.481585+00:00"
+  },
+  "nytimes:2026-12-27": {
+    "message_id": "33341",
+    "sha256": "1b1b1ecb03fe03a39fe9e517c4065e07c7a165f27986216046ebd01d57713d29",
+    "collected_at": "2026-12-27T20:43:21.100970+00:00"
   }
 }
