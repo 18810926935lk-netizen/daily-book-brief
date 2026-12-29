@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-29",
+  "revision": "8e669beee547ac54",
+  "policy_version": "2026-11-09.1",
+  "generated_at": "2026-12-29T08:50:06.875838+08:00",
+  "git_sha": "1e2d6e3e09846e4923ba5f5bec54ee40ea7b19c3",
+  "run_id": "52418438492",
+  "html": "2026-12-29-8e669beee547ac54.html",
+  "markdown": "2026-12-29-8e669beee547ac54.md",
+  "html_sha256": "8e669beee547ac54fcc00408d8502e5f944fe98f9039c9c8f5dcdad0035602c8",
+  "markdown_sha256": "af9f66eb170264da438e7dc4f84d7a9a00c1256a4f94d928b17bca4017adc437",
+  "telegram": {
+    "status": "partial",
+    "documents": 4,
+    "skipped": 2
+  },
+  "ranking_status": "ok",
+  "ranking_issue": "2026-12-21",
+  "prompt_sha256": "40ddacecf8b13e9f8a8f75d69f5883cc468e3d67274f8927338fba7d486e7140"
+}
