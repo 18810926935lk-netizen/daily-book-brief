@@ -813,5 +813,25 @@
     "message_id": "33408",
     "sha256": "506e405a704cdc67ab06545d34ed12ebce7fd74efb72c61513ea57b474e09cab",
     "collected_at": "2026-12-29T22:19:53.684383+00:00"
+  },
+  "nytimes:2026-12-30": {
+    "message_id": "33451",
+    "sha256": "b1d69fd786de5f56922c66b8a23be89acb9a4cb5d76e1f1c53a804cdf22768d8",
+    "collected_at": "2026-12-30T23:36:28.268510+00:00"
+  },
+  "financial-times:undated:33447": {
+    "message_id": "33445",
+    "sha256": "b1e5af57332014d4b37d5390d193edddb3d158f604e9f9c76a200d93d1ae7e02",
+    "collected_at": "2026-12-30T23:40:16.512008+00:00"
+  },
+  "financial-times:2026-12-30": {
+    "message_id": "33445",
+    "sha256": "b1e5af57332014d4b37d5390d193edddb3d158f604e9f9c76a200d93d1ae7e02",
+    "collected_at": "2026-12-30T23:40:16.512008+00:00"
+  },
+  "guardian:2026-12-30": {
+    "message_id": "33461",
+    "sha256": "ce6d699148dd4b78bdaa27752c5fbecaf8ff4f9dafa7d5f7e240fe695713246b",
+    "collected_at": "2026-12-30T23:40:28.491494+00:00"
   }
 }
