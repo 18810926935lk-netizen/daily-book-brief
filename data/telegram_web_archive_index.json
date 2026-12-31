@@ -107,6 +107,19 @@
       "ocr_low_text_pages_remaining": 2
     },
     {
+      "publication": "Financial Times",
+      "filename": "FT ME.pdf",
+      "message_id": "33495",
+      "issue_key": "financial-times:2026-12-31",
+      "issue_date": "2026-12-31",
+      "issue_date_basis": "first_page_date_candidate",
+      "source": "https://t.me/demagazinesharing/33495",
+      "sha256": "79557a8b9f94f2aa2541a56a621e718c7efbd2b9e419e7c217bc12d7de263162",
+      "collected_at": "2026-12-31T21:59:05.054932+00:00",
+      "pages": 18,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
       "publication": "Literary Review",
       "filename": "Literary_Review_of_Canada_-_December_2026.pdf",
       "message_id": "32305",
@@ -550,6 +563,19 @@
       "ocr_low_text_pages_remaining": 0
     },
     {
+      "publication": "The Guardian",
+      "filename": "The Guardian UK - 31 December 2026.pdf",
+      "message_id": "33510",
+      "issue_key": "guardian:2026-12-31",
+      "issue_date": "2026-12-31",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/33510",
+      "sha256": "3f8760f430d1931c088f7929cfb85941f0cd6d941d3661f12060174cd2d63c4b",
+      "collected_at": "2026-12-31T21:59:20.051401+00:00",
+      "pages": 64,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
       "publication": "The New York Review of Books",
       "filename": "The_New_York_Review_of_Books_-_17_December_2026.pdf",
       "message_id": "32300",
@@ -975,6 +1001,19 @@
       "source": "https://t.me/demagazinesharing/33451",
       "sha256": "b1d69fd786de5f56922c66b8a23be89acb9a4cb5d76e1f1c53a804cdf22768d8",
       "collected_at": "2026-12-30T23:36:28.268510+00:00",
+      "pages": 16,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The New York Times",
+      "filename": "NYT International 3112.pdf",
+      "message_id": "33496",
+      "issue_key": "nytimes:2026-12-31",
+      "issue_date": "2026-12-31",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/33496",
+      "sha256": "cbb8ef8e229a005b942e96002337de2579e9b12fef866d01223c72a77f047f68",
+      "collected_at": "2026-12-31T21:55:19.719789+00:00",
       "pages": 16,
       "ocr_low_text_pages_remaining": 0
     },
@@ -1835,6 +1874,19 @@
       "sha256": "9ee6940725049facdcb446f00928e514dac87bd2601da6d20067efbe2903fd6c",
       "collected_at": "2026-12-29T22:15:53.900104+00:00",
       "pages": 40,
+      "ocr_low_text_pages_remaining": 0
+    },
+    {
+      "publication": "The Washington Post",
+      "filename": "The Washington Post - December 31, 2026.pdf",
+      "message_id": "33523",
+      "issue_key": "washington-post:2026-12-31",
+      "issue_date": "2026-12-31",
+      "issue_date_basis": "filename_candidate",
+      "source": "https://t.me/demagazinesharing/33523",
+      "sha256": "641930368a42f50dc00a30502be4ed0a40ad123549e2d69c57edf38162b0f60c",
+      "collected_at": "2026-12-31T21:54:26.471554+00:00",
+      "pages": 39,
       "ocr_low_text_pages_remaining": 0
     }
   ]
