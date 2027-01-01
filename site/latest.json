@@ -1,18 +1,18 @@
 {
-  "date": "2027-01-01",
-  "revision": "038b69158533f2cc",
+  "date": "2027-01-02",
+  "revision": "1b4d2d5a6675833b",
   "policy_version": "2026-11-09.1",
-  "generated_at": "2027-01-01T06:06:47.483290+08:00",
-  "git_sha": "8325446760e6796ea12d27201a8371346f436231",
-  "run_id": "53044193842",
-  "html": "2027-01-01-038b69158533f2cc.html",
-  "markdown": "2027-01-01-038b69158533f2cc.md",
-  "html_sha256": "038b69158533f2cc70eb7dc4e14268e15c907019d1fdfd56e6a5431643a758e5",
-  "markdown_sha256": "9fad653868b556e923ead429c91fe3f94067405efa8da50319fe84e7ec3e8bb7",
+  "generated_at": "2027-01-02T06:27:46.959673+08:00",
+  "git_sha": "c33f5154d6cb2cf0fc62723fdd28bcc585758e02",
+  "run_id": "53208081954",
+  "html": "2027-01-02-1b4d2d5a6675833b.html",
+  "markdown": "2027-01-02-1b4d2d5a6675833b.md",
+  "html_sha256": "1b4d2d5a6675833b619cb46a8efb3a1d54f7208d82194ebc5aa7b585abb06a27",
+  "markdown_sha256": "86d4317aedf0e10e4e84601c7d70b997b1fc71ed32baffa3a0feec1977e1fb16",
   "telegram": {
     "status": "partial",
     "documents": 4,
-    "skipped": 4
+    "skipped": 1
   },
   "ranking_status": "ok",
   "ranking_issue": "2026-12-29",
